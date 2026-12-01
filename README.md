@@ -51,7 +51,7 @@ Matching uses only deterministic integer arithmetic (ETB minor units, no floatin
 ## Stack
 
 - **Vite 6** + **React 19** + **TypeScript** (strict)
-- **Vitest** — 51 tests across 7 test files
+- **Vitest** — 66 tests across 8 test files
 - **Recharts** — synthetic chart data only
 - **react-router-dom 6.30.6** — SPA client-side routing
 - **No backend.** No database. No authentication. No external API calls.
@@ -65,7 +65,7 @@ Matching uses only deterministic integer arithmetic (ETB minor units, no floatin
 # Install (uses .npmrc legacy-peer-deps for React 19 compatibility)
 npm ci
 
-# Run all 51 unit tests
+# Run all 66 unit tests
 npm run test
 
 # Production build (runs tsc --noEmit then Vite build)
@@ -124,7 +124,7 @@ src/
 pages/             # Route-level React components
 components/        # Shared layout
 context/           # RoleContext
-tests/             # Vitest unit tests (51 tests, 7 files)
+tests/             # Vitest unit tests (66 tests, 8 files)
 docs/              # ADAPTER.md — integration prerequisite gates
 ```
 
