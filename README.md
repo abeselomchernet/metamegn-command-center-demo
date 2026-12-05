@@ -2,6 +2,8 @@
 
 > **Synthetic data only. No live payments. No institutional affiliation.**
 > This is an independent research prototype. It is not a product, not a proposal, and not affiliated with any bank, payment operator, or company.
+>
+> **Live Synthetic UI Demo:** <https://metamegn-command-center-demo.vercel.app> *(Static browser prototype only — in-memory synthetic session data, no authentication, no backend, no live payments.)*
 
 ---
 
@@ -96,7 +98,7 @@ npm run dev
 | `/options` | Strategic options explorer (A–E) |
 | `/about` | Scope boundary & proof gates |
 
-SPA deep-links are handled by `vercel.json` rewrite rule (for Vercel static hosting).
+SPA deep-links are handled by `vercel.json` rewrite rule on the static Vercel deployment (<https://metamegn-command-center-demo.vercel.app>).
 
 ---
 
